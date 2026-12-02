@@ -10,7 +10,3 @@
 **External accounts:** watch-only xpub accounts (hardware wallets included), with sends signed externally via PSBT.
 - [ZeusLN/zeus#4210](https://github.com/ZeusLN/zeus/pull/4210) External accounts for the LDK node (draft)
 - [ZeusLN/ldk-node#1](https://github.com/ZeusLN/ldk-node/pull/1) Watch-only on-chain accounts in ldk-node (draft)
-
-**Upstream in [ldk-node](https://github.com/lightningdevkit/ldk-node):**
-- [#1223](https://github.com/lightningdevkit/ldk-node/pull/1223) Count the funding fee in the anchor reserve check for splice-ins
-- [#1204](https://github.com/lightningdevkit/ldk-node/pull/1204) Count the funding fee in anchor reserve checks for channel opens
